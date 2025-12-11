@@ -1,0 +1,1 @@
+# per13_kecerdasan-buatan_loan-data
